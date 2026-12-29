@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestra Boda - 14.02.2027 | Andrea & Sleither</title>
+  <link rel="icon" type="image/png" href="../../../img/favicon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Boda de Andrea & Sleither — 14.02.2027">
+  <meta property="og:description" content="Con inmensa alegría los invitamos a celebrar nuestra boda el 14 de febrero de 2027. ¡Acompáñanos en este día tan especial!">
+  <meta property="og:image" content="Patron.webp">
+  <meta property="og:image:alt" content="Invitación de Boda de Andrea & Sleither">
+  <meta property="og:locale" content="es_ES">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Boda de Andrea & Sleither — 14.02.2027">
+  <meta name="twitter:description" content="Con inmensa alegría los invitamos a celebrar nuestra boda el 14 de febrero de 2027.">
+  <meta name="twitter:image" content="Patron.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            weddingBlue: '#6e1b31',
+            weddingNavy: '#591527',
+            weddingDark: '#3d0d1a',
+            weddingLight: '#f9eef1',
+            weddingCream: '#fbf9f5',
+            weddingBorder: '#7d223a'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            script: ['"Alex Brush"', 'cursive'],
+            sans: ['"Montserrat"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+
+    input, textarea {
+      -webkit-user-select: text;
+      user-select: text;
+    }
+
+    body {
+      background-color: #f7f4ed;
+      color: #591527;
+      font-family: 'Cormorant Garamond', serif;
+      -webkit-font-smoothing: antialiased;
+      margin: 0;
+      padding: 0;
+    }
+
+    .toile-pattern {
+      background-color: #fcfbfa;
+      background-image: 
+        radial-gradient(#591527 0.6px, transparent 0.6px), 
+        radial-gradient(#591527 0.6px, #fcfbfa 0.6px);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+      opacity: 0.98;
+    }
+
+    .ribbon-bow {
+      position: relative;
+      display: inline-block;
+    }
+
+    .fade-up {
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .custom-check {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 1.15rem;
+      height: 1.15rem;
+      border: 1.5px solid #ffffff;
+      border-radius: 2px;
+      outline: none;
+      cursor: pointer;
+      display: inline-grid;
+      place-content: center;
+      transition: all 0.2s ease;
+      background-color: transparent;
+    }
+    .custom-check:checked {
+      background-color: #ffffff;
+    }
+    .custom-check:checked::after {
+      content: "✓";
+      color: #591527;
+      font-size: 0.85rem;
+      font-weight: 800;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .swatch-card {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(89, 21, 39, 0.12);
+      border: 1px solid rgba(89, 21, 39, 0.15);
+    }
+
+    .program-reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    .program-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="p-0 flex justify-center selection:bg-weddingBlue selection:text-white min-h-screen">
+
+  <main class="w-full max-w-[440px] bg-white shadow-2xl overflow-hidden border-x border-[#e4ded4] flex flex-col items-center rounded-b-[40px]">
+
+    <section class="relative w-full px-5 pt-16 pb-20 flex flex-col items-center text-center overflow-hidden border-b border-[#ece6dc] bg-cover bg-center" style="background-image: url('fondo.webp');">
+      
+      <div class="relative z-10 w-full max-w-[335px] border-[3px] border-[#591527] rounded-t-[175px] rounded-b-[175px] p-[5px] bg-white/55 backdrop-blur-[2px] shadow-md">
+        <div class="w-full border-[1.5px] border-[#591527] rounded-t-[168px] rounded-b-[168px] px-6 pt-10 pb-16 bg-white/20 flex flex-col items-center">
+        
+        <div class="w-full max-w-[270px] h-[58px] -mt-8 mb-1">
+          <svg viewBox="0 0 270 65" class="w-full h-full overflow-visible">
+            <defs>
+              <path id="archTextPath" d="M 28,58 A 110,54 0 0,1 242,58" fill="none" />
+            </defs>
+            <text fill="#591527" class="text-[12px] font-sans uppercase font-semibold tracking-[0.22em] opacity-90">
+              <textPath href="#archTextPath" startOffset="50%" text-anchor="middle">
+                INVITACIÓN DE BODA
+              </textPath>
+            </text>
+          </svg>
+        </div>
+
+        <div class="w-16 h-8 text-weddingNavy mb-8">
+          <svg viewBox="0 0 80 40" fill="none" stroke="currentColor" stroke-width="1.8" class="w-full h-full">
+            <ellipse cx="40" cy="18" rx="4.5" ry="3.5" fill="#591527" />
+            <path d="M40,18 C30,4 16,8 18,20 C19,26 29,24 40,18 Z" fill="rgba(89,21,39,0.06)" />
+            <path d="M40,18 C50,4 64,8 62,20 C61,26 51,24 40,18 Z" fill="rgba(89,21,39,0.06)" />
+            <path d="M37,20 C32,28 26,33 22,38" stroke-linecap="round" />
+            <path d="M43,20 C48,28 54,33 58,38" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="relative mb-12 flex flex-col items-center">
+          <span class="text-[30px] sm:text-[32px] tracking-[0.16em] uppercase font-serif font-light text-weddingNavy leading-none">
+            ANDREA
+          </span>
+          <span class="font-script text-[42px] sm:text-[46px] text-weddingNavy block -my-2.5 italic lowercase tracking-normal">
+            &
+          </span>
+          <span class="text-[30px] sm:text-[32px] tracking-[0.16em] uppercase font-serif font-light text-weddingNavy leading-none">
+            SLEITHER
+          </span>
+        </div>
+
+        <div class="max-w-[240px] mx-auto mb-14">
+          <p class="text-[10.5px] uppercase tracking-[0.18em] leading-relaxed font-sans text-weddingNavy/90 font-normal">
+            El destino nos tenía preparados para encontrarnos y hallar nuestra felicidad, la cual hoy deseamos compartir con ustedes.
+          </p>
+        </div>
+
+        <div class="pt-2">
+          <span class="font-serif text-[22px] tracking-[0.2em] font-medium text-weddingNavy">
+            14.02.2027
+          </span>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="w-full bg-[#fbf9f6] px-5 py-24 flex flex-col items-center border-b border-[#ece6dc] bg-cover bg-center relative" style="background-image: url('marco.webp');">
+      <div class="relative w-full max-w-[335px] text-center flex flex-col items-center my-2">
+        
+        <div class="mb-8 mt-4 px-1">
+          <p class="font-serif text-[15.5px] font-bold tracking-wider uppercase text-weddingNavy mb-2.5">
+            ¡Querida Familia y Amigos!
+          </p>
+          <p class="font-sans text-[10.5px] uppercase tracking-[0.16em] leading-relaxed text-weddingNavy/85 font-medium">
+            Con inmensa alegría los invitamos a celebrar el acontecimiento más importante: nuestra boda, que tendrá lugar el 14 de febrero de 2027.
+          </p>
+        </div>
+
+        <div class="relative -top-4 flex flex-col items-center w-full">
+          <div class="w-12 h-px bg-weddingNavy/30 mx-auto mb-5"></div>
+
+          <h3 class="font-serif text-[17.5px] tracking-[0.2em] uppercase text-weddingNavy font-semibold mb-6">
+            Febrero 2027
+          </h3>
+
+          <div class="max-w-[250px] mx-auto text-weddingNavy mb-2">
+            <div class="grid grid-cols-7 text-[10px] font-sans font-medium text-weddingNavy/60 mb-2">
+              <span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span>
+            </div>
+
+            <div class="grid grid-cols-7 gap-y-1.5 text-[12px] font-serif font-medium items-center justify-items-center">
+              <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+              <span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span>
+              
+              <div class="relative flex items-center justify-center w-7 h-7">
+                <svg viewBox="0 0 32 32" fill="#591527" class="w-7 h-7 filter drop-shadow">
+                  <path d="M16 29s-12-7.5-12-16a7 7 0 0 1 12-4.5A7 7 0 0 1 28 13c0 8.5-12 16-12 16z"/>
+                </svg>
+                <span class="absolute text-white font-bold text-[11px] font-sans -mt-0.5">14</span>
+              </div>
+
+              <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
+              <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="w-full bg-weddingNavy text-white px-6 py-16 flex flex-col items-center text-center border-b border-white/15 relative overflow-hidden">
+      <div class="w-full max-w-[335px] border border-white/25 rounded-2xl bg-white/5 p-7 shadow-md flex flex-col items-center">
+        <div class="w-11 h-11 rounded-full bg-white/10 text-white flex items-center justify-center mb-4 border border-white/20">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+        </div>
+
+        <h3 class="font-serif text-[22px] tracking-[0.25em] uppercase text-white font-light mb-2">
+          UBICACIÓN
+        </h3>
+        <div class="w-10 h-px bg-white/30 mx-auto mb-5"></div>
+
+        <div class="mb-3 flex flex-col items-center">
+          <p class="font-serif text-[23px] font-semibold tracking-[0.18em] uppercase text-white leading-tight">
+            INCANTO
+          </p>
+          <span class="font-sans text-[10px] font-medium tracking-[0.24em] uppercase text-slate-200/90 mt-1">
+            SALÓN DE EVENTOS
+          </span>
+        </div>
+
+        <p class="font-sans text-[10.5px] uppercase tracking-[0.15em] leading-relaxed text-slate-200 font-normal max-w-[260px] mb-7">
+          Avenida Reforma km 8.5 local 108 Plaza Colinas frente a Smart Colinas
+        </p>
+
+        <a 
+          href="https://maps.app.goo.gl/6yEEN7fGrXDaGjVA8?g_st=iw" 
+          target="_blank" 
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2 py-2.5 px-7 rounded-full bg-[#fbf9f6] text-weddingNavy font-sans text-[11px] font-semibold tracking-[0.2em] uppercase hover:bg-white active:scale-95 transition-all shadow-md">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+          <span>VER EN GOOGLE MAPS</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="w-full bg-[#fbf9f6] px-6 py-16 flex flex-col items-center text-center border-b border-[#ece6dc] relative overflow-hidden">
+      <h3 class="font-serif text-[22px] tracking-[0.25em] uppercase text-weddingNavy font-normal mb-2">
+        GALERIA
+      </h3>
+      <div class="w-10 h-px bg-weddingNavy/30 mx-auto mb-8"></div>
+
+      <div class="w-full max-w-[335px] flex flex-col items-center">
+        <div id="galleryViewport" class="relative w-full aspect-[4/5] rounded-2xl overflow-hidden border-2 border-weddingNavy/25 shadow-lg bg-weddingLight group">
+          <div id="galleryTrack" class="flex w-full h-full transition-transform duration-700 ease-out">
+            
+            <div class="w-full h-full flex-shrink-0 relative bg-gradient-to-br from-[#f9eef1] via-[#ecd5dc] to-[#d9b2be] flex flex-col items-center justify-center">
+              <img src="foto1.webp" alt="Andrea & Sleither - Momento 1" class="w-full h-full object-cover relative z-10" onerror="this.style.display='none'" />
+              <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-weddingNavy/75">
+                <svg class="w-10 h-10 mb-2 opacity-60" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+                <span class="font-serif text-sm tracking-[0.2em] uppercase">Fotografía 01</span>
+                <span class="font-sans text-[9px] tracking-widest uppercase opacity-70 mt-1">foto1.webp</span>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#3d0d1a]/75 to-transparent z-20 flex items-end justify-between px-4 pb-3.5 text-white">
+                <span class="font-serif italic text-base tracking-wider"> </span>
+                <span class="font-sans text-[9px] tracking-[0.2em] uppercase opacity-90">01 / 04</span>
+              </div>
+            </div>
+
+            <div class="w-full h-full flex-shrink-0 relative bg-gradient-to-br from-[#6e1b31] via-[#591527] to-[#3d0d1a] flex flex-col items-center justify-center">
+              <img src="foto2.webp" alt="Andrea & Sleither - Momento 2" class="w-full h-full object-cover relative z-10" onerror="this.style.display='none'" />
+              <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-[#f9eef1]/80">
+                <svg class="w-10 h-10 mb-2 opacity-60" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+                <span class="font-serif text-sm tracking-[0.2em] uppercase">Fotografía 02</span>
+                <span class="font-sans text-[9px] tracking-widest uppercase opacity-70 mt-1">foto2.webp</span>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#3d0d1a]/75 to-transparent z-20 flex items-end justify-between px-4 pb-3.5 text-white">
+                <span class="font-serif italic text-base tracking-wider"> </span>
+                <span class="font-sans text-[9px] tracking-[0.2em] uppercase opacity-90">02 / 04</span>
+              </div>
+            </div>
+
+            <div class="w-full h-full flex-shrink-0 relative bg-gradient-to-br from-[#f5e6ea] via-[#e2bcc6] to-[#c78f9e] flex flex-col items-center justify-center">
+              <img src="foto3.webp" alt="Andrea & Sleither - Momento 3" class="w-full h-full object-cover relative z-10" onerror="this.style.display='none'" />
+              <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-weddingNavy/75">
+                <svg class="w-10 h-10 mb-2 opacity-60" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+                <span class="font-serif text-sm tracking-[0.2em] uppercase">Fotografía 03</span>
+                <span class="font-sans text-[9px] tracking-widest uppercase opacity-70 mt-1">foto3.webp</span>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#3d0d1a]/75 to-transparent z-20 flex items-end justify-between px-4 pb-3.5 text-white">
+                <span class="font-serif italic text-base tracking-wider"> </span>
+                <span class="font-sans text-[9px] tracking-[0.2em] uppercase opacity-90">03 / 04</span>
+              </div>
+            </div>
+
+            <div class="w-full h-full flex-shrink-0 relative bg-gradient-to-br from-[#591527] via-[#7d223a] to-[#3d0d1a] flex flex-col items-center justify-center">
+              <img src="foto4.webp" alt="Andrea & Sleither - Momento 4" class="w-full h-full object-cover relative z-10" onerror="this.style.display='none'" />
+              <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-[#f9eef1]/80">
+                <svg class="w-10 h-10 mb-2 opacity-60" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+                <span class="font-serif text-sm tracking-[0.2em] uppercase">Fotografía 04</span>
+                <span class="font-sans text-[9px] tracking-widest uppercase opacity-70 mt-1">foto4.webp</span>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#3d0d1a]/75 to-transparent z-20 flex items-end justify-between px-4 pb-3.5 text-white">
+                <span class="font-serif italic text-base tracking-wider"> </span>
+                <span class="font-sans text-[9px] tracking-[0.2em] uppercase opacity-90">04 / 04</span>
+              </div>
+            </div>
+
+          </div>
+
+          <button type="button" onclick="moveGallery(-1)" aria-label="Foto anterior" class="absolute left-3 top-1/2 -translate-y-1/2 z-30 w-8 h-8 rounded-full bg-white/85 text-weddingNavy hover:bg-white shadow-md flex items-center justify-center transition active:scale-90">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+            </svg>
+          </button>
+
+          <button type="button" onclick="moveGallery(1)" aria-label="Siguiente foto" class="absolute right-3 top-1/2 -translate-y-1/2 z-30 w-8 h-8 rounded-full bg-white/85 text-weddingNavy hover:bg-white shadow-md flex items-center justify-center transition active:scale-90">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-4 gap-2.5 w-full mt-3.5">
+          <button type="button" onclick="goToSlide(0)" class="gallery-thumb relative aspect-square rounded-lg overflow-hidden border-2 border-weddingNavy transition-all duration-300 bg-gradient-to-br from-[#f9eef1] to-[#d9b2be]">
+            <img src="foto1.webp" alt="Miniatura 1" class="w-full h-full object-cover relative z-10" onerror="this.style.display='none'" />
+            <span class="absolute inset-0 flex items-center justify-center font-serif text-xs text-weddingNavy font-semibold">01</span>
+          </button>
+
+          <button type="button" onclick="goToSlide(1)" class="gallery-thumb relative aspect-square rounded-lg overflow-hidden border-2 border-transparent opacity-60 hover:opacity-90 transition-all duration-300 bg-gradient-to-br from-[#6e1b31] to-[#3d0d1a]">
+            <img src="foto2.webp" alt="Miniatura 2" class="w-full h-full object-cover relative z-10" onerror="this.style.display='none'" />
+            <span class="absolute inset-0 flex items-center justify-center font-serif text-xs text-[#f9eef1] font-semibold">02</span>
+          </button>
+
+          <button type="button" onclick="goToSlide(2)" class="gallery-thumb relative aspect-square rounded-lg overflow-hidden border-2 border-transparent opacity-60 hover:opacity-90 transition-all duration-300 bg-gradient-to-br from-[#f5e6ea] to-[#c78f9e]">
+            <img src="foto3.webp" alt="Miniatura 3" class="w-full h-full object-cover relative z-10" onerror="this.style.display='none'" />
+            <span class="absolute inset-0 flex items-center justify-center font-serif text-xs text-weddingNavy font-semibold">03</span>
+          </button>
+
+          <button type="button" onclick="goToSlide(3)" class="gallery-thumb relative aspect-square rounded-lg overflow-hidden border-2 border-transparent opacity-60 hover:opacity-90 transition-all duration-300 bg-gradient-to-br from-[#591527] to-[#3d0d1a]">
+            <img src="foto4.webp" alt="Miniatura 4" class="w-full h-full object-cover relative z-10" onerror="this.style.display='none'" />
+            <span class="absolute inset-0 flex items-center justify-center font-serif text-xs text-[#f9eef1] font-semibold">04</span>
+          </button>
+        </div>
+
+        <div class="flex items-center justify-center gap-2 mt-4">
+          <button type="button" onclick="goToSlide(0)" aria-label="Ir a foto 1" class="gallery-dot w-5 h-1.5 rounded-full bg-weddingNavy transition-all duration-300"></button>
+          <button type="button" onclick="goToSlide(1)" aria-label="Ir a foto 2" class="gallery-dot w-1.5 h-1.5 rounded-full bg-weddingNavy/30 transition-all duration-300"></button>
+          <button type="button" onclick="goToSlide(2)" aria-label="Ir a foto 3" class="gallery-dot w-1.5 h-1.5 rounded-full bg-weddingNavy/30 transition-all duration-300"></button>
+          <button type="button" onclick="goToSlide(3)" aria-label="Ir a foto 4" class="gallery-dot w-1.5 h-1.5 rounded-full bg-weddingNavy/30 transition-all duration-300"></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="programaSection" class="w-full bg-weddingNavy text-white px-6 py-20 flex flex-col items-center text-center relative overflow-hidden">
+      <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full border border-white/5 pointer-events-none"></div>
+      <div class="absolute -bottom-16 -left-16 w-48 h-48 rounded-full border border-white/5 pointer-events-none"></div>
+
+      <h2 class="program-reveal text-[24px] tracking-[0.25em] font-serif uppercase font-light mb-12" style="transition-delay: 0ms;">
+        PROGRAMA
+      </h2>
+
+      <div class="flex flex-col items-center w-full max-w-[320px] space-y-10">
+        
+        <div class="program-reveal flex flex-col items-center" style="transition-delay: 120ms;">
+          <div class="w-1.5 h-1.5 rounded-full bg-white mb-2.5"></div>
+          <span class="text-[17px] font-serif font-light tracking-[0.18em] mb-1.5">5:00 PM</span>
+          <h4 class="text-[13px] font-sans font-medium tracking-[0.2em] uppercase text-slate-100 mb-1.5">
+            LLEGADA DE INVITADOS
+          </h4>
+          <p class="text-[9.5px] font-sans font-light tracking-[0.12em] text-slate-300 max-w-[230px]">
+            Recepción y cálida bienvenida para comenzar juntos este día tan especial
+          </p>
+        </div>
+
+        <div class="program-reveal flex flex-col items-center" style="transition-delay: 240ms;">
+          <div class="w-1.5 h-1.5 rounded-full bg-white mb-2.5"></div>
+          <span class="text-[17px] font-serif font-light tracking-[0.18em] mb-1.5">6:30 PM</span>
+          <h4 class="text-[13px] font-sans font-medium tracking-[0.2em] uppercase text-slate-100 mb-1.5">
+            CEREMONIA CIVIL
+          </h4>
+          <p class="text-[9.5px] font-sans font-light tracking-[0.12em] text-slate-300 max-w-[230px]">
+            Acompáñanos a ser testigos de nuestra unión ante la ley y nuestro juramento de amor
+          </p>
+        </div>
+
+        <div class="program-reveal flex flex-col items-center" style="transition-delay: 360ms;">
+          <div class="w-1.5 h-1.5 rounded-full bg-white mb-2.5"></div>
+          <span class="text-[17px] font-serif font-light tracking-[0.18em] mb-1.5">8:00 PM</span>
+          <h4 class="text-[13px] font-sans font-medium tracking-[0.2em] uppercase text-slate-100 mb-1.5">
+            CENA
+          </h4>
+          <p class="text-[9.5px] font-sans font-light tracking-[0.12em] text-slate-300 max-w-[230px]">
+            Banquete de celebración, brindis de honor y momentos inolvidables en compañía de ustedes
+          </p>
+        </div>
+
+        <div class="program-reveal flex flex-col items-center" style="transition-delay: 480ms;">
+          <div class="w-1.5 h-1.5 rounded-full bg-white mb-2.5"></div>
+          <span class="text-[17px] font-serif font-light tracking-[0.18em] mb-1.5">10:00 PM</span>
+          <h4 class="text-[13px] font-sans font-medium tracking-[0.2em] uppercase text-slate-100 mb-1.5">
+            FIN DEL EVENTO
+          </h4>
+          <p class="text-[9.5px] font-sans font-light tracking-[0.12em] text-slate-300 max-w-[230px]">
+            Despedida y agradecimiento por haber compartido nuestra felicidad en este gran día
+          </p>
+          <div class="w-1.5 h-1.5 rounded-full bg-white mt-5"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="w-full bg-[#fbf9f6] py-16 px-6 text-center flex flex-col items-center rounded-b-[40px]">
+      <p class="font-serif text-[26px] tracking-[0.2em] font-normal uppercase text-weddingNavy">
+        ¡Hasta muy pronto!
+      </p>
+      <div class="w-12 h-px bg-weddingNavy/30 mt-4 mb-5"></div>
+      <span class="font-sans text-[10px] tracking-[0.25em] uppercase text-weddingNavy/60">
+        14 • 02 • 2027
+      </span>
+    </footer>
+
+  </main>
+
+  <script>
+    document.addEventListener('contextmenu', (event) => {
+      event.preventDefault();
+    });
+
+    let currentSlide = 0;
+    const totalSlides = 4;
+    let galleryTimer = null;
+
+    function updateGalleryUI() {
+      const track = document.getElementById('galleryTrack');
+      const dots = document.querySelectorAll('.gallery-dot');
+      const thumbs = document.querySelectorAll('.gallery-thumb');
+
+      if (track) {
+        track.style.transform = `translateX(-${currentSlide * 100}%)`;
+      }
+
+      dots.forEach((dot, idx) => {
+        if (idx === currentSlide) {
+          dot.classList.remove('w-1.5', 'bg-weddingNavy/30');
+          dot.classList.add('w-5', 'bg-weddingNavy');
+        } else {
+          dot.classList.remove('w-5', 'bg-weddingNavy');
+          dot.classList.add('w-1.5', 'bg-weddingNavy/30');
+        }
+      });
+
+      thumbs.forEach((thumb, idx) => {
+        if (idx === currentSlide) {
+          thumb.classList.remove('border-transparent', 'opacity-60');
+          thumb.classList.add('border-weddingNavy', 'opacity-100', 'scale-[1.03]');
+        } else {
+          thumb.classList.remove('border-weddingNavy', 'opacity-100', 'scale-[1.03]');
+          thumb.classList.add('border-transparent', 'opacity-60');
+        }
+      });
+    }
+
+    function moveGallery(step) {
+      currentSlide = (currentSlide + step + totalSlides) % totalSlides;
+      updateGalleryUI();
+      resetGalleryAutoplay();
+    }
+
+    function goToSlide(index) {
+      currentSlide = index;
+      updateGalleryUI();
+      resetGalleryAutoplay();
+    }
+
+    function resetGalleryAutoplay() {
+      if (galleryTimer) clearInterval(galleryTimer);
+      galleryTimer = setInterval(() => {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        updateGalleryUI();
+      }, 4500);
+    }
+
+    const galleryViewport = document.getElementById('galleryViewport');
+    if (galleryViewport) {
+      let touchStartX = 0;
+      galleryViewport.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+
+      galleryViewport.addEventListener('touchend', (e) => {
+        const touchEndX = e.changedTouches[0].screenX;
+        const diff = touchStartX - touchEndX;
+        if (Math.abs(diff) > 40) {
+          moveGallery(diff > 0 ? 1 : -1);
+        }
+      }, { passive: true });
+
+      resetGalleryAutoplay();
+    }
+
+    const programItems = document.querySelectorAll('.program-reveal');
+    if (programItems.length > 0) {
+      if ('IntersectionObserver' in window) {
+        const programObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.15,
+          rootMargin: '0px 0px -30px 0px'
+        });
+
+        programItems.forEach((item) => programObserver.observe(item));
+      } else {
+        programItems.forEach((item) => item.classList.add('is-visible'));
+      }
+    }
+  </script>
+</body>
+</html>
